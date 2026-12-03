@@ -1,0 +1,4 @@
+{
+  "effort": "base",
+  "instructions": "# Review instructions\n\nFind the bugs in the changes of this pull request.\n\nA bug is a change that causes wrong behaviour, a security problem or data loss.\nReport only the bugs that this pull request adds.\nDo not report style, naming, formatting or missing tests.\n\nGive these items for each bug:\n\n1. The path of the file.\n2. The line range: the first line and the last line of the bug. Use the line numbers in the new version of the file.\n3. A message of one or two sentences. The message states the bug and its effect.\n4. A severity: `high`, `medium` or `low`.\n\nUse these severity levels:\n\n- `high`: the bug can cause an outage, a security problem or data loss.\n- `medium`: the bug causes wrong behaviour, but the effect is smaller or occurs only in some conditions.\n- `low`: the bug has a small effect.\n\nIf you find no bug, report no finding.\n"
+}
