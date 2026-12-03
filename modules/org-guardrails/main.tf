@@ -16,5 +16,10 @@ data "aws_iam_policy_document" "deny_region" {
       variable = "aws:RequestedRegion"
       values   = ["ap-southeast-2"]
     }
+    condition {
+      test     = "ArnNotLike"
+      variable = "aws:PrincipalArn"
+      values   = ["arn:aws:sts::*:assumed-role/AWSReservedSSO_${var.admin_permission_set}_*/*"]
+    }
   }
 }
